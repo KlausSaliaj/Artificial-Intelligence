@@ -1,0 +1,4 @@
+# Ignore OS/editor/temp files
+.DS_Store
+node_modules/
+.vscode/
